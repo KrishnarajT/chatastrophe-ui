@@ -52,6 +52,13 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
+				meeting: {
+					DEFAULT: 'hsl(var(--meeting-background))',
+					foreground: 'hsl(var(--meeting-foreground))'
+				},
+				participant: 'hsl(var(--participant-bg))',
+				recording: 'hsl(var(--recording-red))',
+				transcription: 'hsl(var(--transcription-orange))',
 				sidebar: {
 					DEFAULT: 'hsl(var(--sidebar-background))',
 					foreground: 'hsl(var(--sidebar-foreground))',
