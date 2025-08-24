@@ -104,6 +104,34 @@ function getDummyData(endpoint: string): any {
       ];
 
     default:
+      // Handle join meeting endpoints
+      if (endpoint.includes('/join')) {
+        return {
+          participants: [
+            {
+              id: 'user_123',
+              name: 'Demo User',
+              email: 'demo@example.com',
+              isMuted: false,
+              isVideoOff: true,
+            },
+            {
+              id: 'user_456',
+              name: 'John Doe',
+              email: 'john@example.com',
+              isMuted: true,
+              isVideoOff: true,
+            },
+            {
+              id: 'user_789',
+              name: 'Jane Smith',
+              email: 'jane@example.com',
+              isMuted: false,
+              isVideoOff: true,
+            }
+          ]
+        };
+      }
       return {};
   }
 }
