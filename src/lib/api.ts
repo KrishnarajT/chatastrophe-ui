@@ -34,7 +34,7 @@ export interface TranscriptionSegment {
 }
 
 // Mock API base URL - replace with your actual backend URL
-const API_BASE_URL = process.env.VITE_API_BASE_URL || 'http://localhost:3000/api';
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:3000/api';
 
 // Utility function for API calls with graceful fallback
 async function apiCall<T>(endpoint: string, options?: RequestInit): Promise<T> {
